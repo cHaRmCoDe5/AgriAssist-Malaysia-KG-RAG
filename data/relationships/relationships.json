@@ -1,0 +1,128 @@
+[
+    {
+        "source": "SKIM PENSIJILAN myGAP PESTICIDE FREE (myGAP.PF)",
+        "source_type": "Certification Scheme",
+        "relationship": "HAS_SECTION",
+        "target": "Pengenalan",
+        "target_type": "General Concept",
+        "doc_id": "doc_001",
+        "source_file": "page_004_index.php_pages_view_1138_mid-396.html"
+    },
+    {
+        "source": "SKIM PENSIJILAN myGAP PESTICIDE FREE (myGAP.PF)",
+        "source_type": "Certification Scheme",
+        "relationship": "HAS_SECTION",
+        "target": "Kelebihan",
+        "target_type": "General Concept",
+        "doc_id": "doc_001",
+        "source_file": "page_004_index.php_pages_view_1138_mid-396.html"
+    },
+    {
+        "source": "SKIM PENSIJILAN myGAP PESTICIDE FREE (myGAP.PF)",
+        "source_type": "Certification Scheme",
+        "relationship": "HAS_SECTION",
+        "target": "Cara Memohon",
+        "target_type": "General Concept",
+        "doc_id": "doc_001",
+        "source_file": "page_004_index.php_pages_view_1138_mid-396.html"
+    },
+    {
+        "source": "SKIM PENSIJILAN myGAP PESTICIDE FREE (myGAP.PF)",
+        "source_type": "Certification Scheme",
+        "relationship": "HAS_SECTION",
+        "target": "Kadar Caj Perkhidmatan",
+        "target_type": "Fee",
+        "doc_id": "doc_001",
+        "source_file": "page_004_index.php_pages_view_1138_mid-396.html"
+    },
+    {
+        "source": "SKIM PENSIJILAN myGAP PESTICIDE FREE (myGAP.PF)",
+        "source_type": "Certification Scheme",
+        "relationship": "HAS_SECTION",
+        "target": "Proses Pensijilan",
+        "target_type": "Certification",
+        "doc_id": "doc_001",
+        "source_file": "page_004_index.php_pages_view_1138_mid-396.html"
+    },
+    {
+        "source": "SKIM PENSIJILAN myGAP PESTICIDE FREE (myGAP.PF)",
+        "source_type": "Certification Scheme",
+        "relationship": "HAS_SECTION",
+        "target": "Sah Laku Sijil & Pembaharuan Sijil",
+        "target_type": "General Concept",
+        "doc_id": "doc_001",
+        "source_file": "page_004_index.php_pages_view_1138_mid-396.html"
+    },
+    {
+        "source": "SKIM PENSIJILAN myGAP PESTICIDE FREE (myGAP.PF)",
+        "source_type": "Certification Scheme",
+        "relationship": "HAS_SECTION",
+        "target": "Senarai Penerima SijilPertanyaan",
+        "target_type": "General Concept",
+        "doc_id": "doc_001",
+        "source_file": "page_004_index.php_pages_view_1138_mid-396.html"
+    },
+    {
+        "source": "Siapa Yang Perlu Memohon Peperiksaan PA & APA?",
+        "source_type": "Exam Category",
+        "relationship": "HAS_SECTION",
+        "target": "Perundangan",
+        "target_type": "Legal Requirement",
+        "doc_id": "doc_002",
+        "source_file": "page_007_index.php_pages_view_1206_mid-408.html"
+    },
+    {
+        "source": "Siapa Yang Perlu Memohon Peperiksaan PA & APA?",
+        "source_type": "Exam Category",
+        "relationship": "HAS_SECTION",
+        "target": "Kelayakan Calon",
+        "target_type": "Eligibility",
+        "doc_id": "doc_002",
+        "source_file": "page_007_index.php_pages_view_1206_mid-408.html"
+    },
+    {
+        "source": "Siapa Yang Perlu Memohon Peperiksaan PA & APA?",
+        "source_type": "Exam Category",
+        "relationship": "HAS_SECTION",
+        "target": "Kategori Calon",
+        "target_type": "General Concept",
+        "doc_id": "doc_002",
+        "source_file": "page_007_index.php_pages_view_1206_mid-408.html"
+    },
+    {
+        "source": "Siapa Yang Perlu Memohon Peperiksaan PA & APA?",
+        "source_type": "Exam Category",
+        "relationship": "HAS_SECTION",
+        "target": "Kadar Fi",
+        "target_type": "Fee",
+        "doc_id": "doc_002",
+        "source_file": "page_007_index.php_pages_view_1206_mid-408.html"
+    },
+    {
+        "source": "Siapa Yang Perlu Memohon Peperiksaan PA & APA?",
+        "source_type": "Exam Category",
+        "relationship": "HAS_SECTION",
+        "target": "Bahan Bacaan Dan Rujukan",
+        "target_type": "General Concept",
+        "doc_id": "doc_002",
+        "source_file": "page_007_index.php_pages_view_1206_mid-408.html"
+    },
+    {
+        "source": "Siapa Yang Perlu Memohon Peperiksaan PA & APA?",
+        "source_type": "Exam Category",
+        "relationship": "HAS_SECTION",
+        "target": "Permohonan Peperiksaan",
+        "target_type": "Application",
+        "doc_id": "doc_002",
+        "source_file": "page_007_index.php_pages_view_1206_mid-408.html"
+    },
+    {
+        "source": "Siapa Yang Perlu Memohon Peperiksaan PA & APA?",
+        "source_type": "Exam Category",
+        "relationship": "HAS_SECTION",
+        "target": "Pegawai Penghubung",
+        "target_type": "General Concept",
+        "doc_id": "doc_002",
+        "source_file": "page_007_index.php_pages_view_1206_mid-408.html"
+    }
+]

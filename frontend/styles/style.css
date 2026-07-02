@@ -1,0 +1,177 @@
+/* ==========================================================
+   AgriAssist Malaysia - Professional Theme
+   ========================================================== */
+
+/* Hide Streamlit Default Elements */
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+header {
+    visibility: hidden;
+}
+
+/* Main App Background */
+.stApp {
+    background: linear-gradient(135deg, #f4fbf6 0%, #eef7ff 100%);
+}
+
+/* Main Header */
+.main-header {
+    background: linear-gradient(90deg, #0f766e, #16a34a);
+    padding: 22px;
+    border-radius: 18px;
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.main-header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 6px;
+}
+
+.main-header p {
+    font-size: 1rem;
+    opacity: 0.95;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: #ffffff;
+    border-right: 1px solid #d9e8dd;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] p {
+    color: #1b4332;
+}
+
+/* Buttons */
+.stButton>button {
+    width: 100%;
+    border-radius: 10px;
+    background: linear-gradient(90deg,#16a34a,#22c55e);
+    color: white !important;
+    font-weight: 600;
+    border: none;
+    padding: 0.65rem;
+    transition: all .25s ease;
+}
+
+.stButton>button:hover {
+    background: linear-gradient(90deg,#15803d,#16a34a);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(22,163,74,.35);
+}
+
+/* Chat Input */
+[data-testid="stChatInput"] {
+    border-radius: 15px;
+}
+
+/* User Chat Bubble */
+[data-testid="stChatMessage"]:has([data-testid="chatAvatarIcon-user"]) {
+    background: #dbeafe;
+    border-radius: 15px;
+    padding: 12px;
+    margin-bottom: 12px;
+}
+
+/* Assistant Chat Bubble */
+[data-testid="stChatMessage"]:has([data-testid="chatAvatarIcon-assistant"]) {
+    background: #ecfdf5;
+    border-radius: 15px;
+    padding: 12px;
+    margin-bottom: 12px;
+}
+
+/* Metric Cards */
+[data-testid="metric-container"] {
+    background: white;
+    border-radius: 14px;
+    border: 1px solid #dbe8df;
+    padding: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
+/* Info / Success Boxes */
+.stAlert {
+    border-radius: 12px;
+}
+
+/* Radio Buttons */
+.stRadio label {
+    font-weight: 500;
+}
+
+/* Expanders */
+.streamlit-expanderHeader {
+    font-weight: 600;
+    color: #14532d;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #94d2bd;
+    border-radius: 6px;
+}
+
+/* Divider */
+hr {
+    border: none;
+    height: 1px;
+    background: #d6e6d7;
+}
+
+/* Source Cards */
+.source-card {
+    background: white;
+    border-left: 5px solid #16a34a;
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,.06);
+}
+
+/* Retrieval Cards */
+.retrieval-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid #dbe8df;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    color: gray;
+    font-size: 0.85rem;
+    margin-top: 25px;
+}
+
+/* Mobile */
+@media (max-width:768px){
+
+.main-header h1{
+    font-size:1.5rem;
+}
+
+.main-header p{
+    font-size:.9rem;
+}
+
+}

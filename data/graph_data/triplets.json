@@ -1,0 +1,142 @@
+[
+    {
+        "triplet_id": "triplet_001",
+        "subject": "SKIM PENSIJILAN myGAP PESTICIDE FREE (myGAP.PF)",
+        "subject_type": "Certification Scheme",
+        "predicate": "HAS_SECTION",
+        "object": "Pengenalan",
+        "object_type": "General Concept",
+        "doc_id": "doc_001",
+        "source_file": "page_004_index.php_pages_view_1138_mid-396.html"
+    },
+    {
+        "triplet_id": "triplet_002",
+        "subject": "SKIM PENSIJILAN myGAP PESTICIDE FREE (myGAP.PF)",
+        "subject_type": "Certification Scheme",
+        "predicate": "HAS_SECTION",
+        "object": "Kelebihan",
+        "object_type": "General Concept",
+        "doc_id": "doc_001",
+        "source_file": "page_004_index.php_pages_view_1138_mid-396.html"
+    },
+    {
+        "triplet_id": "triplet_003",
+        "subject": "SKIM PENSIJILAN myGAP PESTICIDE FREE (myGAP.PF)",
+        "subject_type": "Certification Scheme",
+        "predicate": "HAS_SECTION",
+        "object": "Cara Memohon",
+        "object_type": "General Concept",
+        "doc_id": "doc_001",
+        "source_file": "page_004_index.php_pages_view_1138_mid-396.html"
+    },
+    {
+        "triplet_id": "triplet_004",
+        "subject": "SKIM PENSIJILAN myGAP PESTICIDE FREE (myGAP.PF)",
+        "subject_type": "Certification Scheme",
+        "predicate": "HAS_SECTION",
+        "object": "Kadar Caj Perkhidmatan",
+        "object_type": "Fee",
+        "doc_id": "doc_001",
+        "source_file": "page_004_index.php_pages_view_1138_mid-396.html"
+    },
+    {
+        "triplet_id": "triplet_005",
+        "subject": "SKIM PENSIJILAN myGAP PESTICIDE FREE (myGAP.PF)",
+        "subject_type": "Certification Scheme",
+        "predicate": "HAS_SECTION",
+        "object": "Proses Pensijilan",
+        "object_type": "Certification",
+        "doc_id": "doc_001",
+        "source_file": "page_004_index.php_pages_view_1138_mid-396.html"
+    },
+    {
+        "triplet_id": "triplet_006",
+        "subject": "SKIM PENSIJILAN myGAP PESTICIDE FREE (myGAP.PF)",
+        "subject_type": "Certification Scheme",
+        "predicate": "HAS_SECTION",
+        "object": "Sah Laku Sijil & Pembaharuan Sijil",
+        "object_type": "General Concept",
+        "doc_id": "doc_001",
+        "source_file": "page_004_index.php_pages_view_1138_mid-396.html"
+    },
+    {
+        "triplet_id": "triplet_007",
+        "subject": "SKIM PENSIJILAN myGAP PESTICIDE FREE (myGAP.PF)",
+        "subject_type": "Certification Scheme",
+        "predicate": "HAS_SECTION",
+        "object": "Senarai Penerima SijilPertanyaan",
+        "object_type": "General Concept",
+        "doc_id": "doc_001",
+        "source_file": "page_004_index.php_pages_view_1138_mid-396.html"
+    },
+    {
+        "triplet_id": "triplet_008",
+        "subject": "Siapa Yang Perlu Memohon Peperiksaan PA & APA?",
+        "subject_type": "Exam Category",
+        "predicate": "HAS_SECTION",
+        "object": "Perundangan",
+        "object_type": "Legal Requirement",
+        "doc_id": "doc_002",
+        "source_file": "page_007_index.php_pages_view_1206_mid-408.html"
+    },
+    {
+        "triplet_id": "triplet_009",
+        "subject": "Siapa Yang Perlu Memohon Peperiksaan PA & APA?",
+        "subject_type": "Exam Category",
+        "predicate": "HAS_SECTION",
+        "object": "Kelayakan Calon",
+        "object_type": "Eligibility",
+        "doc_id": "doc_002",
+        "source_file": "page_007_index.php_pages_view_1206_mid-408.html"
+    },
+    {
+        "triplet_id": "triplet_010",
+        "subject": "Siapa Yang Perlu Memohon Peperiksaan PA & APA?",
+        "subject_type": "Exam Category",
+        "predicate": "HAS_SECTION",
+        "object": "Kategori Calon",
+        "object_type": "General Concept",
+        "doc_id": "doc_002",
+        "source_file": "page_007_index.php_pages_view_1206_mid-408.html"
+    },
+    {
+        "triplet_id": "triplet_011",
+        "subject": "Siapa Yang Perlu Memohon Peperiksaan PA & APA?",
+        "subject_type": "Exam Category",
+        "predicate": "HAS_SECTION",
+        "object": "Kadar Fi",
+        "object_type": "Fee",
+        "doc_id": "doc_002",
+        "source_file": "page_007_index.php_pages_view_1206_mid-408.html"
+    },
+    {
+        "triplet_id": "triplet_012",
+        "subject": "Siapa Yang Perlu Memohon Peperiksaan PA & APA?",
+        "subject_type": "Exam Category",
+        "predicate": "HAS_SECTION",
+        "object": "Bahan Bacaan Dan Rujukan",
+        "object_type": "General Concept",
+        "doc_id": "doc_002",
+        "source_file": "page_007_index.php_pages_view_1206_mid-408.html"
+    },
+    {
+        "triplet_id": "triplet_013",
+        "subject": "Siapa Yang Perlu Memohon Peperiksaan PA & APA?",
+        "subject_type": "Exam Category",
+        "predicate": "HAS_SECTION",
+        "object": "Permohonan Peperiksaan",
+        "object_type": "Application",
+        "doc_id": "doc_002",
+        "source_file": "page_007_index.php_pages_view_1206_mid-408.html"
+    },
+    {
+        "triplet_id": "triplet_014",
+        "subject": "Siapa Yang Perlu Memohon Peperiksaan PA & APA?",
+        "subject_type": "Exam Category",
+        "predicate": "HAS_SECTION",
+        "object": "Pegawai Penghubung",
+        "object_type": "General Concept",
+        "doc_id": "doc_002",
+        "source_file": "page_007_index.php_pages_view_1206_mid-408.html"
+    }
+]
